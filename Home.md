@@ -1,4 +1,5 @@
-# Title of the game: Battleship
+# Project topic: Battleship
+![Battle Ship](http://lecampsurleweb.com/media/zoo/images/battleship_00fc0c1ba69101dd9d33f919ed08944b.png)
 
 Team Members:
 1. Aryan - 101885185
