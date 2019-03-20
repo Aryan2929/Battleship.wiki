@@ -1,1 +1,1 @@
-Welcome to the Battleship wiki!
+Ba
