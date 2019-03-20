@@ -36,9 +36,8 @@ This is the screen that allows the player to play the game, if the game is playe
 
 ## Pause Screen
 
-This screen will pause the progress of the game and give the player the options
-of either un-pausing the game or quitting the game. Un-pausing the game will
-return the game back into the Gameplay screen while quitting will return the
-game back to the Main Menu screen.
+This screen will pause the progress of the game and give the player the options of either un-pausing the game or quitting the game. Un-pausing the game will return the game back into the Gameplay screen while quitting will return the game back to the Main Menu screen.
 
 ## Result Screen
+
+The result screen will appear after a game has been complete, it will display which player won and which player lost. It will give the player two options, either play again which will reset the game and return the game back to the gameplay screen. Otherwise the player can select return to main menu which will return the game back to the Main Menu screen.
