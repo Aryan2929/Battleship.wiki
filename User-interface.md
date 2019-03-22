@@ -1,5 +1,5 @@
 At the beginning, when the players open the application, a short video will be played (about 5 seconds) showing the logo or game developer. 
-![](/Users/jaydensss/Desktop/Screen Shot 2019-03-22 at 4.56.16 pm.png)
+
 
 Then it will move to the next screen which has 2 selections for the player to choose whether they want to play versus another player or they want to play versus the machine. At the right bottom of the screen, there are 2 small options are music and instruction. 
 ![](/Users/jaydensss/Desktop/Screen Shot 2019-03-22 at 4.59.26 pm.png)
