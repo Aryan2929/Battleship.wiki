@@ -22,11 +22,11 @@
 * Maximum two players can play at once.
 		* Player able to select Multiplay mode or Single player mode.
 * Game allocates (10*5) board space for each of the player.
-* Both players get unlimited amount of Misslile shooting rounds untill either side of player wins.
+* Both players get an unlimited amount of Missile shooting rounds until either side of player wins.
 * A missile can only destroy (1*1) square size at a time.
-* If player missed target, Otherside player get chance to fire.
-* If player hit a target player will get another chance to fire again.
-* Player can't fire at same location towice.
-* Player can puse game anytime.
-* Hiting a ship won't destroy the ship for example in order to destroy a carrier, carrier takes 5 squares size of space player must hit all 5 square size of the ship to destroy the carrier. 
-* If player wins game ends.
+* If the player missed the target, Otherside player get the chance to fire.
+* If the player hit a target player will get another chance to fire again.
+* Player can't fire at same location twice.
+* Player can pause game anytime.
+* Hitting a ship won't destroy the ship for example in order to destroy a carrier, carrier takes 5 squares size of space player must hit all 5 square sizes of the ship to destroy the carrier. 
+* If the player wins game ends.
