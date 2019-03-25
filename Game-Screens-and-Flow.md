@@ -10,6 +10,8 @@ The Game will work by splitting different areas of the game into separate "scree
 - Pause screen
 - Result screen
 
+![Screens Diagram](https://i.imgur.com/l5kwh0m.png)
+
 These screens and the functionality they provide will be explained in greater detail in the following sections.
 
 ## Splash screen
